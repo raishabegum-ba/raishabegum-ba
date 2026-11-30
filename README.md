@@ -54,6 +54,8 @@ I build scalable automation solutions using **Playwright, TypeScript, Selenium, 
 - Prompt Engineering
 - GitHub Copilot
 - AI Application Testing
+- Agent Orchestration in Claude code
+- 
 
 **DevOps & Tools**
 - Git
@@ -154,6 +156,7 @@ Areas of focus:
 
 - **LinkedIn:** [Raisha Begum](https://www.linkedin.com/in/raishabegumba/)
 - **Email:** ba.raishabegum@gmail.com
+- **Mentoring Github :https://github.com/raishabegumba/RaishaBegum-QA-Mentor
 
 ---
 
